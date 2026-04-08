@@ -1,4 +1,4 @@
-transformers==4.37.2
+transformers==5.0.0rc3
 torch==2.2.0+cpu  # CPU-only version, much smaller
 pandas==2.2.0
 flask==3.0.0
